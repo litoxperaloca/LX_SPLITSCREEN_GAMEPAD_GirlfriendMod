@@ -1,0 +1,15 @@
+name=LX Girlfriend Mod Split-Screen + Gamepad [B42]
+id=LX_SPLITSCREEN_GAMEPAD_GirlfriendMod
+author=litoxperaloca
+description=[EN] Girlfriend Mod (In the Spirit of Kate) for 1 to 4 players on one PC, with a controller each. Every player has their own partner, with their own name, looks, bag, home and orders. They fight next to everybody, never at somebody else's partner, and leave car seats for the players. Gear, bag and appearance windows fit each part of the screen and work with a controller. What you lend comes back the same: loaded guns with their parts, patched clothes, sharpened tools. Home chores are lighter, and it gets along with Bandits NPC. Nothing of Girlfriend Mod is redistributed: its files are read from your installed copy and patched in memory. If an update changes a snippet, that patch is skipped and you are told on screen. Must load AFTER it.
+description=<LINE>
+description=[ES] Girlfriend Mod (In the Spirit of Kate) para 1 a 4 jugadores en la misma PC, con un mando cada uno. Cada jugador tiene su propia pareja, con su nombre, su aspecto, su bolso, su casa y sus órdenes. Pelean al lado de todos, nunca contra la pareja de otro, y dejan asientos del auto para los jugadores. Las ventanas de equipo, bolso y apariencia entran en la parte de pantalla de cada uno y se manejan con el mando. Lo que prestás vuelve igual: armas cargadas y con sus partes, ropa con parches, herramientas afiladas. Las tareas de la casa pesan menos y se lleva bien con Bandits NPC. No se redistribuye nada de Girlfriend Mod: sus archivos se leen de tu copia instalada y se parchean en memoria. Si una actualización cambia un fragmento, ese parche se omite y se avisa en pantalla. Debe cargar DESPUÉS.
+description=<LINE>
+description=[RU] Girlfriend Mod (In the Spirit of Kate) для 1–4 игроков за одним ПК, у каждого свой геймпад. У каждого игрока своя пара: имя, внешность, сумка, дом и приказы. Они сражаются рядом со всеми, не трогают чужую пару и оставляют места в машине игрокам. Окна снаряжения, сумки и внешности помещаются на своей части экрана и управляются геймпадом. Одолженное возвращается таким же: заряженное оружие с модулями, одежда с заплатками, заточенные инструменты. Домашние дела стали легче для процессора, мод ладит с Bandits NPC. Файлы Girlfriend Mod не распространяются: они читаются из вашей копии и меняются в памяти. Загружать ПОСЛЕ него.
+modversion=0.1.0
+versionMin=42.23
+poster=poster.png
+icon=icon.png
+url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_GirlfriendMod
+require=\GirlfriendMod
+loadModAfter=\GirlfriendMod,\Bandits2,\LX_BanditsSplit

@@ -1,0 +1,17 @@
+{
+    "UI_LXGF_name": "LX Girlfriend Mod (pantalla dividida + mando)",
+    "UI_LXGF_desc": "Cada jugador de esta pantalla tiene su propia pareja. Su menú se abre con cruceta arriba. Los cambios valen enseguida, también en una partida empezada.",
+    "UI_LXGF_opt_player": "Pareja para el jugador %1",
+    "UI_LXGF_opt_player_tip": "Si lo apagás, la pareja se va y vuelve igual que estaba cuando lo prendas de nuevo.",
+    "UI_LXGF_opt_keep": "La misma pareja para tu próximo personaje",
+    "UI_LXGF_opt_keep_tip": "Si tu personaje muere y la pareja sigue viva, el nuevo sigue con ella, con su bolso, su equipo y su casa.",
+    "UI_LXGF_opt_bandits": "Llevarse bien con Bandits NPC",
+    "UI_LXGF_opt_bandits_tip": "Bandits ya no la mueve como a un zombi, y ella no ataca a la gente amiga de ese mod.",
+    "UI_LXGF_pad_up": "cruceta arriba",
+    "UI_LXGF_hint_gear": "Arriba y abajo: elegir. Izquierda y derecha: cambiar de lista. Lo nuevo reemplaza lo que llevaba ahí, y lo viejo vuelve a vos. B: cerrar.",
+    "UI_LXGF_hint_gear_bag": "Arriba y abajo: elegir. Izquierda y derecha: cambiar de lista. Se mueve toda la pila. En casa, guarda lo del bolso en los muebles. B: cerrar.",
+    "UI_LXGF_hint_style": "Izquierda y derecha: cambiar. A en el nombre: escribirlo.",
+    "UI_LXGF_keyboard_busy": "Otro jugador está escribiendo. Probá de nuevo en un momento.",
+    "UI_LXGF_no_target": "LX Girlfriend Mod necesita tener activo Girlfriend Mod (In the Spirit of Kate) para hacer algo.",
+    "UI_LXGF_not_loaded": "LX Girlfriend Mod no pudo arrancar Girlfriend Mod. Revisá que este quede debajo en la lista de mods. El motivo está en console.txt."
+}

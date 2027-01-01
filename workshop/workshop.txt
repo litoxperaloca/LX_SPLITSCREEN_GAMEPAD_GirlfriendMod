@@ -1,0 +1,64 @@
+version=1
+id=
+title=LX Girlfriend Mod Split-Screen + Gamepad [B42]
+description=[h1]LX Girlfriend Mod Split-Screen + Gamepad[/h1]
+description=Splitscreen / split screen / local couch co-op and controller support for Girlfriend Mod (In the Spirit of Kate) in Project Zomboid Build 42 (B42).
+description=Every player on the same PC has their own partner.
+description=
+description=[h2]What it does[/h2]
+description=[list]
+description=[*][b]One partner each[/b] - Name, looks, bag, home and orders belong to each player. In the original there is one, and in split-screen she switches owner by herself.
+description=[*][b]Windows that fit your part[/b] - Gear, bag and appearance, entirely with a controller, for one to four players.
+description=[*][b]On the same side[/b] - Partners help everybody, never attack each other, and leave car seats for the players.
+description=[*][b]Lend without losing[/b] - Ammo, attachments, sharpness, patches and dirt come back as they were.
+description=[*][b]No more missing zombies[/b] - The original could delete an ordinary zombie wearing the partner's clothes.
+description=[*][b]Same partner after a death[/b] - With bag, gear and home. Can be turned off.
+description=[*][b]Gets along with Bandits 2[/b] - That mod no longer handles the partner as a zombie.
+description=[*][b]Lighter[/b] - In our test with 300 zombies, two partners cost less than one in the original.
+description=[*][b]None of Girlfriend Mod's code is redistributed[/b] - Its files are read from your installed copy and patched in memory.
+description=[/list]
+description=[b]Requires:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3828333447]Girlfriend Mod (In the Spirit of Kate)[/url].
+description=[b]Load it AFTER[/b] the original.
+description=[b]Controller:[/b] hold D-pad up, point with the right stick and release. Keyboard: K, as in the original.
+description=[b]Settings:[/b] Options > Mods > LX Girlfriend Mod.
+description=[b]First release:[/b] so far tested outside the game, with its Lua engine and up to four simulated controllers. Please report problems on GitHub.
+description=[b]License:[/b] CC0 1.0 - public domain.
+description=[b]Full details:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_GirlfriendMod]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Español[/h2]
+description=Girlfriend Mod (In the Spirit of Kate) en pantalla dividida (splitscreen, pantalla partida, coop local de sillón) y con mando, para Project Zomboid Build 42 (B42).
+description=Cada jugador de la misma PC tiene su propia pareja.
+description=
+description=[h2]Qué hace[/h2]
+description=[list]
+description=[*][b]Una pareja cada uno[/b] - Nombre, aspecto, bolso, casa y órdenes son de cada jugador. En el original hay una sola y, en pantalla dividida, cambia de dueño sola.
+description=[*][b]Ventanas que entran en tu parte[/b] - Equipo, bolso y apariencia, enteras con el mando, de uno a cuatro jugadores.
+description=[*][b]Del mismo lado[/b] - Las parejas ayudan a todos, no se atacan entre ellas y dejan asientos del auto para los jugadores.
+description=[*][b]Prestar sin perder[/b] - Balas, accesorios, filo, parches y suciedad vuelven como estaban.
+description=[*][b]No desaparecen más zombis[/b] - El original podía borrar un zombi común con la misma ropa que la pareja.
+description=[*][b]La misma pareja después de una muerte[/b] - Con bolso, equipo y casa. Se puede apagar.
+description=[*][b]Se lleva bien con Bandits 2[/b] - Ese mod ya no la maneja como a un zombi.
+description=[*][b]Más liviano[/b] - En nuestra prueba con 300 zombis, dos parejas cuestan menos que una en el original.
+description=[*][b]No se redistribuye el código de Girlfriend Mod[/b] - Sus archivos se leen de tu copia instalada y se parchean en memoria.
+description=[/list]
+description=[b]Requiere:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3828333447]Girlfriend Mod (In the Spirit of Kate)[/url].
+description=[b]Cargá este DESPUÉS[/b] del original.
+description=[b]Con mando:[/b] mantené la cruceta arriba, apuntá con el stick derecho y soltá. Con teclado: K, como en el original.
+description=[b]Opciones:[/b] Opciones > Mods > LX Girlfriend Mod.
+description=[b]Primera versión:[/b] por ahora probada fuera del juego, con su motor de Lua y hasta cuatro mandos simulados. Si algo anda mal, avisá en GitHub.
+description=[b]Licencia:[/b] CC0 1.0 - dominio público.
+description=[b]Detalle completo:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_GirlfriendMod]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Русский[/h2]
+description=Girlfriend Mod для разделённого экрана (splitscreen, локальный кооп) и геймпадов в Project Zomboid Build 42 (B42). У каждого игрока своя пара, свои окна и приказы.
+description=[b]Требует:[/b] Girlfriend Mod (In the Spirit of Kate). [b]Загружать ПОСЛЕ[/b] него.
+description=[b]Геймпад:[/b] удерживайте крестовину вверх и выберите правым стиком. Клавиатура: K.
+description=[b]Первая версия:[/b] проверена пока вне игры. Об ошибках пишите на [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_GirlfriendMod]GitHub[/url].
+description=
+description=[hr][/hr]
+description=[b]If these mods made your co-op run work, you can buy me a coffee:[/b] [url=https://ko-fi.com/litoxperaloca]ko-fi.com/litoxperaloca[/url]
+description=[b]More LX mods for split-screen / Más mods LX / Ещё моды LX:[/b] [url=https://steamcommunity.com/id/litoxperaloca/myworkshopfiles/?appid=108600]Steam Workshop[/url]
+tags=Build 42;Multiplayer;Misc
+visibility=public

@@ -1,0 +1,17 @@
+{
+    "UI_LXGF_name": "LX Girlfriend Mod (Split-Screen + Gamepad)",
+    "UI_LXGF_desc": "Every player on this screen has their own partner. Open her menu with D-pad up. Changes apply right away, also in a game you already started.",
+    "UI_LXGF_opt_player": "Partner for player %1",
+    "UI_LXGF_opt_player_tip": "If you turn it off, the partner leaves and comes back just the same when you turn it on again.",
+    "UI_LXGF_opt_keep": "Same partner for your next character",
+    "UI_LXGF_opt_keep_tip": "If your character dies and the partner is alive, the new one keeps the partner, with the bag, the gear and the home.",
+    "UI_LXGF_opt_bandits": "Get along with Bandits NPC",
+    "UI_LXGF_opt_bandits_tip": "Bandits no longer drag the partner around like a zombie, and the partner does not attack friendly people from that mod.",
+    "UI_LXGF_pad_up": "D-pad up",
+    "UI_LXGF_hint_gear": "Up and down: choose. Left and right: change list. New clothes replace what was worn there, and the old ones come back to you. B: close.",
+    "UI_LXGF_hint_gear_bag": "Up and down: choose. Left and right: change list. The whole stack moves. At home, the bag is put away in the house storage. B: close.",
+    "UI_LXGF_hint_style": "Left and right: change. A on the name: write it.",
+    "UI_LXGF_keyboard_busy": "Another player is typing. Try again in a moment.",
+    "UI_LXGF_no_target": "LX Girlfriend Mod needs Girlfriend Mod (In the Spirit of Kate) active to do anything.",
+    "UI_LXGF_not_loaded": "LX Girlfriend Mod could not start Girlfriend Mod. Check that this one is below it in the mod list. The reason is in console.txt."
+}
